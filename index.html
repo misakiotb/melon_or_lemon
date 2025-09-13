@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>メロン・レモン フラッシュカードゲーム</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- スタート画面 -->
+        <div id="start-screen" class="screen">
+            <h1>メロン・レモン<br>フラッシュカードゲーム</h1>
+            <p>画像を見て「メロン」か「レモン」を<br>口頭で答えてください！</p>
+            
+            <div class="difficulty-selection">
+                <h3>難易度を選択してください</h3>
+                <button id="easy-btn" class="difficulty-btn active">初級（1秒表示）</button>
+                <button id="medium-btn" class="difficulty-btn">中級（0.5秒表示）</button>
+                <button id="hard-btn" class="difficulty-btn">上級（0.2秒表示）</button>
+            </div>
+            
+            <button id="start-btn" class="main-btn">ゲーム開始</button>
+        </div>
+
+        <!-- カウントダウン画面 -->
+        <div id="countdown-screen" class="screen hidden">
+            <div class="countdown-display">
+                <div id="countdown-number">5</div>
+                <p>準備してください...</p>
+            </div>
+        </div>
+
+        <!-- ゲーム画面 -->
+        <div id="game-screen" class="screen hidden">
+            <div class="game-info">
+                <span id="question-counter">問題 1 / 10</span>
+            </div>
+            <div class="image-container">
+                <img id="game-image" src="" alt="フラッシュカード">
+            </div>
+        </div>
+
+        <!-- 終了画面 -->
+        <div id="end-screen" class="screen hidden">
+            <h2>ゲーム終了！</h2>
+            <p>お疲れ様でした！<br>10問すべて表示しました。</p>
+            
+            <button id="back-to-start-btn" class="main-btn">スタート画面に戻る</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
